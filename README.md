@@ -153,10 +153,32 @@ Customer-history features use only past orders, so they are point-in-time safe.
 
 **Screenshots** (save them to `reports/figures/`)
 
-![Missing values](results/figures/missing_values.png)
-![Outliers before and after](results/figures/outliers_before_after.png)
-![Correlation heatmap](results/figures/correlation_heatmap.png)
-![Pipeline Summary](results/figures/pipeline_summary.png)
+
+## 📊 Data Analysis & Visualization
+
+<table>
+  <tr>
+    <td align="center" width="50%">
+      <strong>Missing Values Analysis</strong><br><br>
+      <img src="results/figures/missing_values.png" width="100%" alt="Missing Values Analysis">
+    </td>
+    <td align="center" width="50%">
+      <strong>Outliers Before and After Treatment</strong><br><br>
+      <img src="results/figures/outliers_before_after.png" width="100%" alt="Outliers Before and After">
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="50%">
+      <strong>Correlation Heatmap</strong><br><br>
+      <img src="results/figures/correlation_heatmap.png" width="100%" alt="Correlation Heatmap">
+    </td>
+    <td align="center" width="50%">
+      <strong>Pipeline Summary</strong><br><br>
+      <img src="results/figures/pipeline_summary.png" width="100%" alt="Pipeline Summary">
+    </td>
+  </tr>
+</table>
+
 
 ---
 
