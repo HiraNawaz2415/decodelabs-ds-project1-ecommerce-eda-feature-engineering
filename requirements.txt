@@ -24,3 +24,6 @@ ipykernel
 
 # Optional: feature-store demo (point-in-time joins). Uncomment to enable.
 # feast
+
+# Saving the fitted modelling pipeline (risk_pipeline.joblib)
+joblib>=1.3
