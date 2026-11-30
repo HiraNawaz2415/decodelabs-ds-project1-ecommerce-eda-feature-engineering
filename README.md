@@ -153,9 +153,10 @@ Customer-history features use only past orders, so they are point-in-time safe.
 
 **Screenshots** (save them to `reports/figures/`)
 
-![Missing values](reports/figures/missing_values.png)
-![Outliers before and after](reports/figures/outliers_before_after.png)
-![Correlation heatmap](reports/figures/correlation_heatmap.png)
+![Missing values](results/figures/missing_values.png)
+![Outliers before and after](results/figures/outliers_before_after.png)
+![Correlation heatmap](results/figures/correlation_heatmap.png)
+![Pipeline Summary](results/figures/pipeline_summary.png)
 
 ---
 
