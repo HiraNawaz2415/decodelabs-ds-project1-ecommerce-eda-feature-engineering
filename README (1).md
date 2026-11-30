@@ -201,31 +201,31 @@ Customer-history features use only past orders (sorted by `Date`, ties broken by
   <tr>
     <td align="center" width="50%">
       <strong>Missing Values Analysis</strong><br><br>
-      <img src="reports/figures/missing_values.png" width="100%" alt="Missing Values Analysis">
+      <img src="results/figures/missing_values.png" width="100%" alt="Missing Values Analysis">
     </td>
     <td align="center" width="50%">
       <strong>Imputer Comparison (10 seeds)</strong><br><br>
-      <img src="reports/figures/imputation_comparison.png" width="100%" alt="Imputer comparison">
+      <img src="results/figures/imputation_comparison.png" width="100%" alt="Imputer comparison">
     </td>
   </tr>
   <tr>
     <td align="center" width="50%">
       <strong>Outliers Before and After Treatment</strong><br><br>
-      <img src="reports/figures/outliers_before_after.png" width="100%" alt="Outliers Before and After">
+      <img src="results/figures/outliers_before_after.png" width="100%" alt="Outliers Before and After">
     </td>
     <td align="center" width="50%">
       <strong>EDA Dashboard</strong><br><br>
-      <img src="reports/figures/eda_dashboard.png" width="100%" alt="EDA dashboard">
+      <img src="results/figures/eda_dashboard.png" width="100%" alt="EDA dashboard">
     </td>
   </tr>
   <tr>
     <td align="center" width="50%">
       <strong>Correlation Heatmap (after collinearity removal)</strong><br><br>
-      <img src="reports/figures/correlation_heatmap.png" width="100%" alt="Correlation Heatmap">
+      <img src="results/figures/correlation_heatmap.png" width="100%" alt="Correlation Heatmap">
     </td>
     <td align="center" width="50%">
       <strong>Pipeline Summary</strong><br><br>
-      <img src="reports/figures/pipeline_summary.png" width="100%" alt="Pipeline Summary">
+      <img src="results/figures/pipeline_summary.png" width="100%" alt="Pipeline Summary">
     </td>
   </tr>
 </table>
