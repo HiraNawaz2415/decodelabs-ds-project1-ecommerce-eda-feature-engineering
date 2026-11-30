@@ -151,8 +151,6 @@ Customer-history features use only past orders, so they are point-in-time safe.
 | Median | `__` | `__` |
 | KNN (k = 5) | `__` | `__` |
 
-**Screenshots** (save them to `reports/figures/`)
-
 
 ## 📊 Data Analysis & Visualization
 
