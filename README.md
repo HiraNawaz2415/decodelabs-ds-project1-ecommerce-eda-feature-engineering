@@ -73,6 +73,105 @@ The notebook follows an **Input → Process → Output** design.
 
 ---
 
+## 🏗️ End-to-End Pipeline Architecture
+
+```mermaid
+flowchart TB
+    A["📂 RAW E-COMMERCE DATA<br/>14 Original Columns<br/>dataset.xlsx"]
+
+    subgraph INPUT["MODULE 1 — INPUT & DATA AUDIT"]
+        B["Data Loading<br/>Pandas / Excel"]
+        C["Data Quality Audit<br/>Shape • Dtypes • Duplicates"]
+        D["Missing Values Analysis<br/>Percentage & Patterns"]
+        E["Data Integrity Checks<br/>Invalid & Impossible Values"]
+    end
+
+    subgraph CLEAN["MODULE 2 — DATA CLEANING"]
+        F["Exact Arithmetic Repair<br/>TotalPrice = Quantity × UnitPrice"]
+        G["Missing Value Decision Matrix"]
+        H["Mean / Median / KNN<br/>Imputation"]
+        I["Categorical Handling<br/>NoCoupon & Group-wise Median"]
+        J["Outlier Detection<br/>IQR & Z-Score"]
+        K["Outlier Treatment<br/>Winsorization using np.clip"]
+    end
+
+    subgraph FEATURE["MODULE 3 — FEATURE ENGINEERING"]
+        L["Date-Based Features<br/>Year • Month • Quarter • Season"]
+        M["Customer Behaviour Features<br/>Order Sequence • Customer Tenure"]
+        N["Purchase Features<br/>Coupon • Quantity-to-Cart Ratio"]
+        O["Price Segmentation<br/>UnitPriceTier"]
+        P["Total: 11 Engineered Features"]
+    end
+
+    subgraph PROCESS["MODULE 4 — FEATURE PROCESSING"]
+        Q["Categorical Encoding<br/>One-Hot Encoding"]
+        R["Correlation Analysis<br/>Pearson Correlation Matrix"]
+        S["Multicollinearity Removal<br/>Threshold |r| > 0.80"]
+        T["Feature Scaling<br/>StandardScaler"]
+    end
+
+    subgraph VALIDATION["MODULE 5 — DATA VALIDATION"]
+        U["Pandera Data Contracts<br/>Dtype & Range Validation"]
+        V["Lazy Validation<br/>Collect Failure Cases"]
+        W["Data Integrity Verification<br/>Missing Values & Constraints"]
+    end
+
+    subgraph OUTPUT["MODULE 6 — OUTPUT & FEATURE SERVING"]
+        X["Clean Dataset<br/>clean_dataset.csv"]
+        Y["Unscaled Model-Ready Data<br/>model_ready_unscaled.csv"]
+        Z["Scaled Model-Ready Data<br/>model_ready_scaled.csv"]
+        AA["Feature Store Export<br/>Parquet + event_timestamp"]
+        AB["Feast Feature Repository<br/>Point-in-Time Joins"]
+    end
+
+    A --> B
+    B --> C
+    C --> D
+    D --> E
+    E --> F
+    F --> G
+    G --> H
+    G --> I
+    H --> J
+    I --> J
+    J --> K
+    K --> L
+    L --> M
+    M --> N
+    N --> O
+    O --> P
+    P --> Q
+    Q --> R
+    R --> S
+    S --> U
+    U --> V
+    V --> W
+    W --> X
+    W --> Y
+    Y --> T
+    T --> Z
+    Y --> AA
+    AA --> AB
+
+    subgraph EXPERIMENT["IMPUTATION EXPERIMENT"]
+        AC["Hide 15% of ItemsInCart"]
+        AD["Mean vs Median vs KNN"]
+        AE["RMSE & Standard Deviation Ratio"]
+    end
+
+    G -.-> AC
+    AC --> AD
+    AD --> AE
+
+    style A fill:#dbeafe,stroke:#2563eb,color:#172554
+    style P fill:#dcfce7,stroke:#16a34a,color:#14532d
+    style W fill:#fef3c7,stroke:#d97706,color:#78350f
+    style X fill:#e0e7ff,stroke:#6366f1,color:#312e81
+    style Y fill:#e0e7ff,stroke:#6366f1,color:#312e81
+    style Z fill:#e0e7ff,stroke:#6366f1,color:#312e81
+    style AB fill:#f3e8ff,stroke:#9333ea,color:#581c87
+```
+
 ## Key Features
 
 ### 1. Missing-value decision matrix
