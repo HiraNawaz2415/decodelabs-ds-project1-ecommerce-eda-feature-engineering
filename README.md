@@ -73,8 +73,6 @@ The notebook follows an **Input → Process → Output** design.
 
 ---
 
-## 🏗️ End-to-End Pipeline Architecture
-
 ```mermaid
 flowchart TB
     A["📂 RAW E-COMMERCE DATA<br/>14 Original Columns<br/>dataset.xlsx"]
