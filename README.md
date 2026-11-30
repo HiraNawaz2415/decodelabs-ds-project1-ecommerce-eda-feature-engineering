@@ -255,8 +255,8 @@ pip install feast
 ## Author
 
 **Your Hira Nawaz**
-- GitHub: [@your-username](https://github.com/HiraNawaz2415)
+- GitHub: [@HiraNawaz2415](https://github.com/HiraNawaz2415)
 
-- Email: your.email@example.com
+- Email: nawazhira48@gmail.com
 
 *Built during the DecodeLabs Industrial Training Kit, Batch 2026.*
