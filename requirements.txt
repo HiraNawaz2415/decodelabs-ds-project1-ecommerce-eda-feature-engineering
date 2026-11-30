@@ -1,0 +1,26 @@
+# Core data stack
+pandas>=2.0
+numpy>=1.24
+scipy>=1.10
+
+# ML preprocessing (KNNImputer, StandardScaler)
+scikit-learn>=1.3
+
+# Visualization
+matplotlib>=3.7
+seaborn>=0.12
+
+# Data contracts / validation
+pandera>=0.20
+
+# File I/O (Excel input, Parquet feature-store output) and Google Drive download
+openpyxl>=3.1
+pyarrow>=14.0
+gdown>=5.0
+
+# Notebook runtime (local use)
+jupyter
+ipykernel
+
+# Optional: feature-store demo (point-in-time joins). Uncomment to enable.
+# feast
